@@ -2,12 +2,12 @@
 
 O banco contém collection para cada aplicação. Cada documento é uma distribuição, e cada distribuição contem um array com os ambientes. Cada ambiente contem um json que representa o WebConfig.
 
-    // Collection LegalOne
+    // Collection App
 
     {
-      "Legalone": [
+      "App": [
         {
-          "FirmBR": {
+          "Distribution1": {
             "enviroments": [
               {
                 "name": "preProd",
@@ -81,7 +81,7 @@ O banco contém collection para cada aplicação. Cada documento é uma distribu
           }
         },
         {
-          "CorpBR": {
+          "Distribution2": {
             "enviroments": [
               {
                 "name": "preProd",
@@ -161,7 +161,7 @@ O banco contém collection para cada aplicação. Cada documento é uma distribu
     {
       "WebAPI": [
         {
-          "FirmBR": {
+          "Distribution1": {
             "enviroments": [
               {
                 "name": "preProd",
@@ -235,7 +235,7 @@ O banco contém collection para cada aplicação. Cada documento é uma distribu
           }
         },
         {
-          "CorpBR": {
+          "Distribution2": {
             "enviroments": [
               {
                 "name": "preProd",
